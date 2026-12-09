@@ -83,7 +83,7 @@ body {
     isolation: isolate;
     display: flow-root;
     min-height: 100vh;
-    background: linear-gradient(to bottom, #1d5c8b 0%, #1d568b 25%, #1d518b 50%, #1d468b 75%, #1d408b 100%);
+    background: linear-gradient(to bottom, #592e8f 0%, #6432a1 25%, #592e8f 50%, #3e2063 75%, #201133 100%);
 }
 
 /*box up the name container */
@@ -160,6 +160,13 @@ body {
 
 .model-card h3 {
     margin: 0 0 12px;
+    color: white;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.pdf-card h3 {
+	margin: 0 0 12px;
     color: white;
     font-size: 1.5rem;
     text-align: center;
