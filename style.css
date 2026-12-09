@@ -18,7 +18,7 @@ body {
     position: relative;
     isolation: isolate;
     display: flow-root;
-    background: linear-gradient(to bottom, #0a0f29 0%, #0e122d 20%, #121b3a 40%, #1a1f47 60%, #1e2251 85%, #1d5c8b 100%);
+    background: linear-gradient(to top, #6737bf 0%, #542d9c 25%, #472782 50%, #331c5e 75%, #1d1036 100%);
 }
 
 .parallax-background {
